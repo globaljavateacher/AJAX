@@ -3,12 +3,12 @@
 <html>
 	<head>
 		<meta charset="UTF-8">
-		<title>AJAX fetch</title>
+		<title>AJAX jQuery</title>
 		<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 	</head>
 	<body>
 		<div>
-			<h1>AJAX fetch</h1>
+			<h1>AJAX jQuery</h1>
 		</div>
 		<div>
 			<input type="text" id="artist" placeholder="아티스트명">

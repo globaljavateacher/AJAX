@@ -11,10 +11,12 @@
 		<welcome-file>default.jsp</welcome-file>
 		<welcome-file>default.xhtml</welcome-file>
 	</welcome-file-list>
+	<!-- 
 	<jsp-config>
         <jsp-property-group>
             <url-pattern>*.jsp</url-pattern>
             <el-ignored>true</el-ignored>
         </jsp-property-group>
     </jsp-config>
+     -->
 </web-app>
